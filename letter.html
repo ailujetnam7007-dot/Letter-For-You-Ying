@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</div>
+    <title>A Little Letter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+    @font-face {
+    font-family: 'Bernard-Mt-Condensed-Font.ttf';
+    src: url('Bernard-Mt-Condensed-Font.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'DM Sans', sans-serif;
+            color: white;
+
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    #4389ee 0%,
+                    #285ac0 55%,
+                    #123f91 100%
+                );
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 35px 20px;
+        }
+        h1 {
+            font-family: 'Bernard-Mt-Condensed-Font.ttf', serif;
+            font-size: clamp(30px, 5vw, 200px);
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin: 0 0 8px;
+            text-align: center;
+            color: #eaf0fc;
+            animation: fadeDown 1s ease both;
+        }
+
+
+        .subtitle {
+            font-size: clamp(14px, 2vw, 22px);
+            letter-spacing: 5px;
+            text-align: center;
+            margin: 0 0 12px;
+            animation: fadeDown 1.2s ease both;
+        }
+
+        .letter-box {
+            .letter-box {
+    width: min(1150px, 92vw);
+    height: auto;
+    min-height: 500px;
+
+    padding: 40px 55px;
+    margin: 0 auto;
+
+    background: #07166f;
+    border-radius: 35px;
+
+    color: white;
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+
+    overflow: visible;
+    box-sizing: border-box;
+
+    html {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.letter-box p {
+    margin-bottom: 20px;
+    overflow-wrap: break-word;
+}
+.letter-image {
+    display: block;
+    width: 75%;
+    max-width: 600px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+.letter-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.letter-row img {
+    width: 35%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.letter-row p {
+    flex: 1;
+    margin: 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.letter-row1 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.letter-row1 img {
+    width: 35%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.letter-row1 p {
+    flex: 1;
+    margin: 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.letter-row2 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.letter-row2 img {
+    width: 35%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.letter-row2 p {
+    flex: 1;
+    margin: 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.letter-row3 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.letter-row3 img {  
+    width: 35%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.letter-row3 p {
+    flex: 1;
+    margin: 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+}
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding-top: 55px;
+            }
+
+            .subtitle {
+                letter-spacing: 3px;
+            }
+
+            .letter-box {
+                border-radius: 24px;
+                padding: 22px;
+            }
+        }
+        .letter-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-bottom: 20px;
+}
+
+.know-button {
+    background-color: #ffffff;
+    color: #10246f;
+    border: 1px solid #ffffff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.know-button:hover {
+    background-color: #dceaff;
+    transform: scale(1.05);
+}
+
+
+.home-button-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto 15px;
+    text-align: left;
+}
+
+.home-button-container .home-button {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #07166f;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.home-button-container .home-button:hover {
+    background: #ffffff;
+    color: #07166f;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+    </style>
+
+</head>
+
+
+<body>
+
+<div class="home-button-container">
+    <a href="index.html" class="home-button">← Back to Home</a>
+</div>
+
+<h1>A Little Letter</h1>
+
+<p class="subtitle">
+    Basaha para di tika ma labay
+</p>
+
+</div>
+
+    <div class="letter-box">
+        
+<div class="letter-box">
+
+    <p>Dear Ying,</p>
+
+    <p>I don't know if I have ever truly been able to explain what you mean to me.</p>
+
+    <p>But now I will, and it will be my first time, so please read. Pag dli okay rasab, kinsa rman sab ko HAHAHAHAHA.</p>
+
+    <p>Ying, I am truly grateful for how you came into my life. It was very unexpected, especially coming from you. Like, just randomly meeting you through a Billiards competition, the way you just noticed me out of the blue, then randomly becoming my friend and eventually my best friend in Grade 10 to 11. I am out of words for how surprised I am HAHAHAHAHA.</p>
+
+    <p>Then, fast forward, due to how busy we were in school, we suddenly just stopped contacting each other. I was also busy, not just with school but also with finding myself. A lot just happened to me, the struggles and ups and downs in life, but yet I still stood strong for myself HEHEHEHE.</p>
+
+    <p>Moving on, JHS to SHS was already done. Moving on to college, during my 1st year, that's where my life changed. Although I had finally figured myself out, I thought maybe I would change a bit, try and experience new things.</p>
+
+    <p>I grouped myself with boys because it made me feel safe and comfortable. The group was randomly formed and called the “Brainstorming Guys.” Then we planned and just bonded.</p>
+
+    <p>And I remembered that ONE hangout where me and the group went to Bay Walk to eat and take pictures. After that, we went home, with pictures full of new memories.</p>
+
+    <p>And as I planned to post that ONE picture on my FB Myday, nde ko na mahanap ung picture kay nag-format diay kog cp gikan HAHAHAHHA. Bsta, that's where it all started, the beginning of an unexpected chapter.</p>
+
+    <p>You randomly replied to my MD.</p> 
+
+    <img src="first.jpg" alt="Our Conversation" class="letter-image">
+    
+    <p>Pero that time, I wasn't able to say whether I was gay ba because I was still scared, nde lng confused, to come out about being part of the LGBT community due to family pressure.</p>
+
+    <p>But because of my friends, a lot of realizations in college, and also finding new answers from my parents, I wasn't expecting na tatanggapin pa rin nila ako if mag-tell nako sa kanila. Kaya yown, ni-risk ko. Then my mother just told me na, “ilhan man.” Even my ate HAHAHAHA. And yownnn, gumaan na ung pakiramdam kowww. Naiba na ung view ko sa world because I finally took the courage to tell them. In the end, accept pala nila ako, pero kila mama and ung ate ko lang.</p>
+
+    <div class="letter-row">
+
+        <img src="thirdy.png" alt="Our conversation">
+
+    <p>Fast forward, we still contacted each other 
+        as Best Friends, then kalit rakag chat HAHAHAHAHA. 
+        I feel that this part is finally the answer 
+        to your thoughts kung straight bako or nde. Grabee nohhhh, kinalkal ko pa talaga para may proof king ina HAHAHAHHA. 
+        Though nde ako masyado into looking back at 
+        my past, pero dahil sayo, GOWW nlangg.</p>
+
+    </div>
+    <p>Kaya yownnnn, my idea kana, then we just chitchat sometimes since we were also focused on our college life.</p>
+
+    <p>Fast forward again, from nonstop chatting with each other, there's a bit of a flicker of light into my heart. Wow chada. Pero that time, I was still confused because I really thought you were straight.</p>
+
+    <p>A lot really came up in my life. Nde ko nlang i-mention dito because I want to forget it na.</p>
+
+    <p>That's why, after talking and updating each other for so long, my twist na dun sa part na nagbibigayan na ng mga MIX SIGNALS, starting from you, then ako na ang nalilito dhil again, may unting feelings na ako sayo. And dun na time I thought you were straight, and may pinarinig kang ibang tao sa NOTES mo.</p>
+
+    <div class="letter-row1">
+
+        <img src="second.jpg" alt="Our conversation">
+
+        <div class="text-content">
+
+    <p>Then in Sept-Oct 2026, foundation day namin, and I 
+        joined the MASS DANCE to experience new things in 
+        college, with nonstop practice, while also updating 
+        with you NYAHAHAHA. Kaya yown.</p>
+
+         <h2 class="letter-section-title">The Moment of Truth</h2>
+
+    <p>In September, I believe, dhil un na ung day na 
+        mag-perform nami. Nag-notes ka ng eme2x mo, 
+        and nag-reply lang ako na “inlab nas ying2x e 
+        kuan sa mama” and BOOM! HAHAHAHAHAHA.
+    </p>
+
+    </div>
+</div>
+
+
+    <p>Na para bang Rising Action to Climax WAHAHAHAHHAHA. Literal na “Plot Twist.”</p>
+
+    <p>Sorry if bingi ako ha. I'm just too scared to assume. Blind panga, ano ung word mo? “TORPE” and "MANHID" yan. Pero that time, my heart was beating fast, and I struggled with what to say because it was our time to perform, and I was at my classmate's BH nagpe-prepare. Like, I was literally choked by my own words because I didn't know how to react. Even my hands got cold because I really thought you were just joking around NAAAAAAA. Serious ka pala HUHUHUHUHU.</p>
+
+    <p>Kaya I stopped replying because we were about to go to school. I turned off my phone to focus on the event, but deep inside my head, grabe nag-overthink HAHAHAHAHHAHAHAHHA.</p>
+
+    <p>After the performance, 3rd lng kami. I don't want to talk about it too much na.</p>
+
+    <p>Going back home, nag-online nako, and taking the risk eh no, nag-post ako sa MD na boyish type, then suddenly you just gave me notes ACKKKK. Na-pressure nako nun eh because alam ko para sakin un. King ina ka talaga, Yingggg.</p>
+
+    <p>I didn't chat you, but I also did the same thing. I used my signs in notes, then you just randomly changed your notes, answering my notes HUHUHUHU.</p>
+
+    <p>Kaya sa notes na tayo nag-paparinigan. Pero dhil saka tired ko sa event natutulog ako, in the morning, nagpaparinig ka naman, and ni-risk ko nalangggg dhil again, may feelings na ako sayo ehhhhhh ket may customer pa ako na nag pa print sakin, multitask ko nlang.</p>
+
+    <p>Although that time, wala na talaga akong plan mag-RS. U know naman because I told you na about that topic. Nde ko na babalikan.</p>
+
+     
+    <div class="letter-row2">
+
+        <img src="fourth.jpg" alt="Our conversation">
+    
+        <div class="text-content">
+
+    <p>In the end, we finally got together. Grabeng plot twisttt, 
+        especially from you explaining about how and why, like 
+        the part where you told me na 4 years you waited 
+        because we met each other way back in 2023 pa sa 
+        Citylypics Billiards. Chrrr, na para bang my 
+        “Red String of Faith” HAHAHAHHAHA. eme lng</p>
+
+        <h2 class="letter-section-title"></h2>
+
+     <p>Kaya yown, Halag ga-struggle pa ta because it's our first 
+        time being in a relationship. Awwwwee.</p>
+        
+        </div>
+    </div>
+
+
+    <p>From having callsigns “Ying” to “Mings” to “Bab-” yieeee ikaw nay sumpay WAHAHAHAHHAHA.</p>
+
+    <p>Kaya I don't know how many words I can use to describe how much you have become a part of me. I truly hope that we continue to stay together, no matter how many times we fight or how often we don't get to see each other. Because I've grown soo attached to you, I've learned to put my faith in you po.</p>
+
+    <p>Let's continue fighting for our future together, with balance, understanding, and faithfulness.</p>
+
+    <div class="letter-row3">
+
+        <img src="last.jpg" alt="Our conversation">
+    
+        <div class="text-content">
+    
+    <p>We both took the risk, and I hope that in the future, we will both 
+        continue to take risks for whatever comes our way as we stay 
+        together. Eme2x lang to ha <em>nde natin ma predict ung future</em> 
+        –Mariel T.</p>
+
+        <div class="closing">
+        
+        <h2 class="letter-section-title"></h2>
+
+        <p>You wait, I will also wait.</p>
+       
+        <h2 class="letter-section-title"></h2>
+
+        <p>You comfort me, I will also comfort you.</p>
+
+        <h2 class="letter-section-title"></h2>
+
+        <p>You stay by my side, and I will stay by yours.</p>
+
+        <h2 class="letter-section-title"></h2>
+
+        <p>I'm your first, you are also my first.</p>
+
+        <h2 class="letter-section-title"></h2>
+
+        <p>I'm your last, you are also my last.</p>
+
+        <h2 class="letter-section-title"></h2>
+
+        <p>Whether Pinky Promises or not, having trust and faith is just a need.</p>
+
+         <p>My dear, I will forever cherish our moments. Even if we don't get to see each other much in person, 
+            having a connection is enough.</p>
+
+        </div>
+        </div>
+    </div>
+
+
+    <p class="final-message">
+        <em>    I love you with all my heart, in the quietest and sincerest way. No grand words could ever capture the depth of my affection, for my heart has long found its home in you.-</em>
+    </p>
+<div class="letter-footer">
+    <a href="something.html" class="know-button">
+        Something To Know
+    </a>
+
+</div>
+
+</body>
+</html>

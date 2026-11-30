@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Something</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="hero">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div> 
+    <div class="stars" aria-hidden="true">
+      <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>·</span><span>✦</span>
+    </div>
+
+    <section class="intro">
+      <p class="text">A LITTLE SOMETHING</p>
+      <h1>Yow, Ying<span>...</span></h1>
+      <p class="subtitle">I made a little place on the internet, just for you.</p>
+     <a class="cta" href="letter.html" target="_blank">
+    MEOWSS IT
+</a>
+    </section>
+
+   
+    <div class="bouquet-wrap" id="surprise">
+      <img class="bouquet" src="bouquet.png.png" alt="A blue and white bouquet with a black cat and an orange cat"
+           onerror="this.style.display='none'; document.querySelector('.artwork-note').style.display='block';" />
+      <p class="artwork-note">Add your bouquet artwork as <strong>bouquet.png.png</strong> to show it here.</p>
+    </div>
+    <div class="bottom-fade"></div>
+  </main>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="./Halsey.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const music = document.getElementById("bgMusic");
+    music.volume = 0.4;
+
+    function startMusic() {
+        music.play().then(() => {
+            console.log("Music is playing!");
+        }).catch(error => {
+            console.log("Music could not play:", error);
+        });
+    }
+
+    document.addEventListener("click", startMusic, { once: true });
+    document.addEventListener("keydown", startMusic, { once: true });
+</script>
+
+</body>
+
+</html> 
